@@ -1,6 +1,4 @@
-Welcome to the rate.bot.com.tw wiki!
-
-[Golang ： How to write log to a file:](https://groups.google.com/forum/#!topic/golang-nuts/PWi7VgZSbv4)
+[how to use log.SetOutput write log to a file](https://groups.google.com/forum/#!topic/golang-nuts/PWi7VgZSbv4)
 
 You are correct, os.Open only opens files for reading.
 
